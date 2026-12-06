@@ -59,7 +59,7 @@ def main() -> int:
 
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     with open(OUTPUT_PATH, "w", encoding="utf-8", newline="\n") as handle:
-        handle.write(line + "\n")
+        handle.write(line)
 
     print(line)
     print(
